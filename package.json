@@ -1,0 +1,10 @@
+{
+  "name": "ksiegowosc-opspilot-netlify",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static Netlify landing page for OpsPilot Ksiegowosc.",
+  "scripts": {
+    "dev": "python3 -m http.server 8888",
+    "build": "printf 'Static site: no build step required.\\n'"
+  }
+}
